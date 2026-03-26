@@ -1,0 +1,26 @@
+{
+  "name": "web-crawler",
+  "version": "1.0.0",
+  "description": "Build a Web Scraper in TypeScript",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "start": "tsx ./src/index.ts"
+  },
+  "devDependencies": {
+    "@types/commander": "^2.12.0",
+    "@types/jsdom": "^28.0.1",
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.1"
+  },
+  "dependencies": {
+    "commander": "^14.0.3",
+    "jsdom": "^29.0.1",
+    "p-limit": "^7.3.0"
+  }
+}
